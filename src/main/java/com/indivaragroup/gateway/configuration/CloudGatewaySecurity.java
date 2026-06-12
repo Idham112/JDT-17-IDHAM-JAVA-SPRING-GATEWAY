@@ -104,6 +104,7 @@ public class CloudGatewaySecurity {
                         .pathMatchers(HttpMethod.GET,"/sockjs/**").permitAll()
                         .pathMatchers(HttpMethod.GET,"/ws/**").permitAll()
                         .pathMatchers(HttpMethod.POST, "/api/v1/oauth/login").permitAll()
+                        .pathMatchers(HttpMethod.POST, "/api/v1/oauth/register").permitAll()
                         .anyExchange().authenticated()
                 )
                 .addFilterAt(new LocalWebFilter(), SecurityWebFiltersOrder.AUTHENTICATION)
